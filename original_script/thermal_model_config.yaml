@@ -1,0 +1,20 @@
+heat_transfer:
+  steel_k_w_per_mk: 45.0 # W/m-K
+  cement_k_w_per_mk: 1.5 # W/m-K
+  water_gap_k_w_per_mk: 0.6 # W/m-K for the water-filled external annulus above cement top
+  rock_k_w_per_mk: 2.5 # W/m-K
+  rock_radial_depth_cased_m: 1.0
+  rock_radial_depth_open_m: 10.0
+  open_hole_roughness_factor: 1.2
+
+surface_system:
+  tank_ua_w_per_k: 1800.0
+
+well_defaults:
+  surface_temp_degc: 15.0
+  geothermal_gradient_degc_per_100m: 2.7
+  td_m_tvd: 5100.0
+  casing_shoe_m_tvd: 4200.0
+  cement_top_m_tvd: 3200.0
+  flow_rate_us_gpm: 275.0
+  active_tank_bbl: 314.5

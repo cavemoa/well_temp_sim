@@ -1,0 +1,66 @@
+defaults:
+  drill_pipe: "4 in, 12.9 lb/ft"
+  casing: "7 5/8 in, 29.7 lb/ft"
+  bit: "6 3/4 in"
+
+drill_pipe:
+  - name: "4 in, 12.9 lb/ft"
+    od_in: 4.0
+    weight_lbft: 12.9
+  - name: "4 in, 14.0 lb/ft"
+    od_in: 4.0
+    weight_lbft: 14.0
+  - name: "5 in, 19.5 lb/ft"
+    od_in: 5.0
+    weight_lbft: 19.5
+
+casings:
+  - name: "20 in, 94.0 lb/ft"
+    od_in: 20.0
+    weight_lbft: 94.0
+    hole_diameter_in: 26.0
+  - name: "16 in, 84.0 lb/ft"
+    od_in: 16.0
+    weight_lbft: 84.0
+    hole_diameter_in: 19.0
+  - name: "10 3/4 in, 55.5 lb/ft"
+    od_in: 10.75
+    weight_lbft: 55.5
+    hole_diameter_in: 13.5
+  - name: "7 5/8 in, 26.4 lb/ft"
+    od_in: 7.625
+    weight_lbft: 26.4
+    hole_diameter_in: 9.5
+  - name: "7 5/8 in, 29.7 lb/ft"
+    od_in: 7.625
+    weight_lbft: 29.7
+    hole_diameter_in: 9.5
+  - name: "7 5/8 in, 33.7 lb/ft"
+    od_in: 7.625
+    weight_lbft: 33.7
+    hole_diameter_in: 9.5
+
+bit_sizes:
+  - name: "6 3/4 in"
+    diameter_in: 6.75
+  - name: "6 1/4 in"
+    diameter_in: 6.25
+  - name: "6 1/8 in"
+    diameter_in: 6.125
+
+well_construction:
+  - name: "Surface casing"
+    casing_name: "20 in, 94.0 lb/ft"
+    hole_diameter_in: 26.0
+    shoe_depth_m: 300.0
+    cement_top_m: 0.0
+  - name: "Intermediate 1"
+    casing_name: "16 in, 84.0 lb/ft"
+    hole_diameter_in: 19.0
+    shoe_depth_m: 1000.0
+    cement_top_m: 0.0
+  - name: "Intermediate 2"
+    casing_name: "10 3/4 in, 55.5 lb/ft"
+    hole_diameter_in: 13.5
+    shoe_depth_m: 3190.0
+    cement_top_m: 2800.0
